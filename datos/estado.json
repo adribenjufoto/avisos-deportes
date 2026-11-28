@@ -627,7 +627,17 @@
  "chats": [
   "JUXaHvgR3Xuz4A=="
  ],
- "pendientes": [],
+ "pendientes": [
+  {
+   "comp": "esp.2",
+   "equipo": "tenerife",
+   "inicio": "2026-11-28T15:15Z",
+   "mio": "245",
+   "partido": "espn:401882297",
+   "pj_antes": 14,
+   "resultado": "❌ Albacete 4-0 Tenerife"
+  }
+ ],
  "pj": {
   "barca|esp.1": 13,
   "barca|uefa.champions": 5,
@@ -681,6 +691,7 @@
   "espn:401883107",
   "espn:401882804",
   "acb:105454",
-  "espn:401915378"
+  "espn:401915378",
+  "espn:401882297"
  ]
 }
