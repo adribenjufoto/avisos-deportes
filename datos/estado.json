@@ -629,20 +629,20 @@
  ],
  "pendientes": [
   {
-   "comp": "esp.2",
-   "equipo": "tenerife",
-   "inicio": "2026-11-28T15:15Z",
-   "mio": "245",
-   "partido": "espn:401882297",
-   "pj_antes": 14,
-   "resultado": "❌ Albacete 4-0 Tenerife"
+   "comp": "esp.1",
+   "equipo": "barca",
+   "inicio": "2026-11-29T15:15Z",
+   "mio": "83",
+   "partido": "espn:401882794",
+   "pj_antes": 13,
+   "resultado": "✅ Deportivo 1-5 Barcelona"
   }
  ],
  "pj": {
   "barca|esp.1": 13,
   "barca|uefa.champions": 5,
   "canarias|acb": 9,
-  "tenerife|esp.2": 14
+  "tenerife|esp.2": 15
  },
  "resumen_dia": "2026-11-29",
  "terminados": [
@@ -692,6 +692,7 @@
   "espn:401882804",
   "acb:105454",
   "espn:401915378",
-  "espn:401882297"
+  "espn:401882297",
+  "espn:401882794"
  ]
 }
