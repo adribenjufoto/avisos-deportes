@@ -178,9 +178,9 @@
     "en_casa": false,
     "equipo": "canarias",
     "estadio": "",
-    "estado": "pre",
-    "goles_local": 0,
-    "goles_visit": 0,
+    "estado": "post",
+    "goles_local": 78,
+    "goles_visit": 92,
     "hora_canarias": true,
     "hora_valida": true,
     "id": "acb:105456",
@@ -636,6 +636,15 @@
    "partido": "espn:401882700",
    "pj_antes": 14,
    "resultado": "✅ Barcelona 2-1 Atlético Madrid"
+  },
+  {
+   "comp": "acb",
+   "equipo": "canarias",
+   "inicio": "2026-12-05T17:00:00Z",
+   "mio": "La Laguna Tenerife",
+   "partido": "acb:105456",
+   "pj_antes": 9,
+   "resultado": "✅ iLERNA Lleida 78-92 La Laguna Tenerife"
   }
  ],
  "pj": {
@@ -695,6 +704,7 @@
   "espn:401882297",
   "espn:401882794",
   "espn:401882700",
-  "espn:401936433"
+  "espn:401936433",
+  "acb:105456"
  ]
 }
