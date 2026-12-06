@@ -8,7 +8,7 @@
   "espn:401882804"
  ],
  "cache_acb": {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "partidos": [
    {
     "comp": "acb",
@@ -645,6 +645,24 @@
    "partido": "acb:105456",
    "pj_antes": 9,
    "resultado": "✅ iLERNA Lleida 78-92 La Laguna Tenerife"
+  },
+  {
+   "comp": "esp.1",
+   "equipo": "barca",
+   "inicio": "2026-12-05T20:00Z",
+   "mio": "83",
+   "partido": "espn:401882783",
+   "pj_antes": 15,
+   "resultado": "✅ Barcelona 4-1 Celta Vigo"
+  },
+  {
+   "comp": "esp.2",
+   "equipo": "tenerife",
+   "inicio": "2026-12-05T20:00Z",
+   "mio": "245",
+   "partido": "espn:401883095",
+   "pj_antes": 15,
+   "resultado": "➖ Tenerife 1-1 Eldense"
   }
  ],
  "pj": {
@@ -705,6 +723,8 @@
   "espn:401882794",
   "espn:401882700",
   "espn:401936433",
-  "acb:105456"
+  "acb:105456",
+  "espn:401882783",
+  "espn:401883095"
  ]
 }
