@@ -8,7 +8,7 @@
   "espn:401882804"
  ],
  "cache_acb": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "partidos": [
    {
     "comp": "acb",
@@ -636,6 +636,15 @@
    "partido": "espn:401882783",
    "pj_antes": 15,
    "resultado": "✅ Barcelona 4-1 Celta Vigo"
+  },
+  {
+   "comp": "uefa.champions",
+   "equipo": "barca",
+   "inicio": "2026-12-08T20:00Z",
+   "mio": "83",
+   "partido": "espn:401915285",
+   "pj_antes": 5,
+   "resultado": "✅ Barcelona 2-1 Manchester City"
   }
  ],
  "pj": {
@@ -698,6 +707,7 @@
   "espn:401936433",
   "acb:105456",
   "espn:401882783",
-  "espn:401883095"
+  "espn:401883095",
+  "espn:401915285"
  ]
 }
