@@ -196,9 +196,9 @@
     "en_casa": true,
     "equipo": "canarias",
     "estadio": "Santiago Martín, La Laguna",
-    "estado": "pre",
-    "goles_local": 0,
-    "goles_visit": 0,
+    "estado": "in",
+    "goles_local": 67,
+    "goles_visit": 61,
     "hora_canarias": true,
     "hora_valida": true,
     "id": "acb:105473",
@@ -634,7 +634,7 @@
   "canarias|acb": 10,
   "tenerife|esp.2": 17
  },
- "resumen_dia": "2026-12-09",
+ "resumen_dia": "2026-12-11",
  "terminados": [
   "espn:401882846",
   "espn:401915435",
