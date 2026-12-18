@@ -8,7 +8,7 @@
   "espn:401882804"
  ],
  "cache_acb": {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "partidos": [
    {
     "comp": "acb",
@@ -241,7 +241,7 @@
     "inicio": "2026-12-20T11:30:00Z",
     "local": "Valencia Basket",
     "rival": "Valencia Basket",
-    "tv": "DAZN, Movistar Plus +, Orange",
+    "tv": "DAZN, Movistar Plus + (7), Orange",
     "visitante": "La Laguna Tenerife"
    },
    {
