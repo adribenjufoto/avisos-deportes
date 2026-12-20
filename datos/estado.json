@@ -233,9 +233,9 @@
     "en_casa": false,
     "equipo": "canarias",
     "estadio": "",
-    "estado": "pre",
-    "goles_local": 0,
-    "goles_visit": 0,
+    "estado": "post",
+    "goles_local": 91,
+    "goles_visit": 97,
     "hora_canarias": true,
     "hora_valida": true,
     "id": "acb:105488",
@@ -637,6 +637,15 @@
    "partido": "espn:401882762",
    "pj_antes": 17,
    "resultado": "✅ Barcelona 3-0 Real Sociedad"
+  },
+  {
+   "comp": "acb",
+   "equipo": "canarias",
+   "inicio": "2026-12-20T11:30:00Z",
+   "mio": "La Laguna Tenerife",
+   "partido": "acb:105488",
+   "pj_antes": 12,
+   "resultado": "✅ Valencia Basket 91-97 La Laguna Tenerife"
   }
  ],
  "pj": {
@@ -708,6 +717,7 @@
   "espn:401883087",
   "espn:401938080",
   "espn:401938073",
-  "espn:401882762"
+  "espn:401882762",
+  "acb:105488"
  ]
 }
