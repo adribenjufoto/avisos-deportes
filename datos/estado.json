@@ -646,6 +646,15 @@
    "partido": "acb:105488",
    "pj_antes": 12,
    "resultado": "✅ Valencia Basket 91-97 La Laguna Tenerife"
+  },
+  {
+   "comp": "esp.2",
+   "equipo": "tenerife",
+   "inicio": "2026-12-20T15:15Z",
+   "mio": "245",
+   "partido": "espn:401883080",
+   "pj_antes": 18,
+   "resultado": "➖ Tenerife 0-0 Real Oviedo"
   }
  ],
  "pj": {
@@ -718,6 +727,7 @@
   "espn:401938080",
   "espn:401938073",
   "espn:401882762",
-  "acb:105488"
+  "acb:105488",
+  "espn:401883080"
  ]
 }
