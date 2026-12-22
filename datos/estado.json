@@ -9,7 +9,7 @@
   "espn:401882762"
  ],
  "cache_acb": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "partidos": [
    {
     "comp": "acb",
@@ -260,7 +260,7 @@
     "inicio": "2026-12-27T12:00:00Z",
     "local": "La Laguna Tenerife",
     "rival": "Surne Bilbao",
-    "tv": "DAZN, Movistar Plus +, Orange",
+    "tv": "DAZN, Vamos, Orange",
     "visitante": "Surne Bilbao"
    },
    {
@@ -637,22 +637,13 @@
    "partido": "espn:401882762",
    "pj_antes": 17,
    "resultado": "✅ Barcelona 3-0 Real Sociedad"
-  },
-  {
-   "comp": "esp.2",
-   "equipo": "tenerife",
-   "inicio": "2026-12-20T15:15Z",
-   "mio": "245",
-   "partido": "espn:401883080",
-   "pj_antes": 18,
-   "resultado": "➖ Tenerife 0-0 Real Oviedo"
   }
  ],
  "pj": {
   "barca|esp.1": 17,
   "barca|uefa.champions": 6,
   "canarias|acb": 13,
-  "tenerife|esp.2": 18
+  "tenerife|esp.2": 19
  },
  "resumen_dia": "2026-12-21",
  "terminados": [
