@@ -9,7 +9,7 @@
   "espn:401882762"
  ],
  "cache_acb": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "partidos": [
    {
     "comp": "acb",
@@ -260,7 +260,7 @@
     "inicio": "2026-12-27T12:00:00Z",
     "local": "La Laguna Tenerife",
     "rival": "Surne Bilbao",
-    "tv": "DAZN, Vamos, Orange",
+    "tv": "DAZN en abierto, Vamos, Orange",
     "visitante": "Surne Bilbao"
    },
    {
