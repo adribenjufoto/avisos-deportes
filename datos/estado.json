@@ -251,9 +251,9 @@
     "en_casa": true,
     "equipo": "canarias",
     "estadio": "Santiago Martín, La Laguna",
-    "estado": "pre",
-    "goles_local": 0,
-    "goles_visit": 0,
+    "estado": "post",
+    "goles_local": 105,
+    "goles_visit": 88,
     "hora_canarias": true,
     "hora_valida": true,
     "id": "acb:105494",
@@ -628,7 +628,17 @@
  "chats": [
   "JUXaHvgR3Xuz4A=="
  ],
- "pendientes": [],
+ "pendientes": [
+  {
+   "comp": "acb",
+   "equipo": "canarias",
+   "inicio": "2026-12-27T12:00:00Z",
+   "mio": "La Laguna Tenerife",
+   "partido": "acb:105494",
+   "pj_antes": 13,
+   "resultado": "✅ La Laguna Tenerife 105-88 Surne Bilbao"
+  }
+ ],
  "pj": {
   "barca|esp.1": 18,
   "barca|uefa.champions": 6,
@@ -700,6 +710,7 @@
   "espn:401938073",
   "espn:401882762",
   "acb:105488",
-  "espn:401883080"
+  "espn:401883080",
+  "acb:105494"
  ]
 }
